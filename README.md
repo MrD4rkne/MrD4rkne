@@ -13,6 +13,8 @@
 
 - 👨‍💻 All of my projects are available at [github.com/MrD4rkne](https://github.com/MrD4rkne)
 
+- 📄 My latest CV: [Marcin_Szopa_CV.pdf](https://github.com/MrD4rkne/MrD4rkne/releases/download/cv/Marcin_Szopa_CV.pdf)
+
 - 📫 You can reach me at: **[marcinsz.pv@gmail.com](mailto:marcinsz.pv@gmail.com)**
 
 <h3 align="left">or on socials:</h3>
